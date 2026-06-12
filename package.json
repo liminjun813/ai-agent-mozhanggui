@@ -1,0 +1,53 @@
+{
+  "name": "zhanggui",
+  "version": "1.0.0",
+  "description": "手机钢化膜门店智能 CLI - 库存、订单、报价、AI 智能助手 (仿瑞幸 CLI 架构)",
+  "main": "cli.js",
+  "bin": {
+    "zhanggui": "./cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js",
+    "test": "node cli.js --version && node cli.js invent ls",
+    "postinstall": "node scripts/postinstall.js"
+  },
+  "keywords": [
+    "cli",
+    "ai",
+    "mcp",
+    "agent",
+    "shop",
+    "retail",
+    "smart-store",
+    "phone-accessory",
+    "screen-protector",
+    "zhanggui",
+    "lmm"
+  ],
+  "author": {
+    "name": "膜掌柜团队",
+    "email": "dev@zhanggui.dev",
+    "url": "https://github.com/doudou-coder/zhanggui"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/doudou-coder/zhanggui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/doudou-coder/zhanggui/issues"
+  },
+  "homepage": "https://github.com/doudou-coder/zhanggui#readme",
+  "engines": {
+    "node": ">=16.0.0"
+  },
+  "dependencies": {
+    "commander": "^11.0.0",
+    "chalk": "^4.1.2",
+    "inquirer": "^8.2.6",
+    "conf": "^12.0.0",
+    "axios": "^1.6.0",
+    "cli-table3": "^0.6.3",
+    "ora": "^5.4.1"
+  }
+}
